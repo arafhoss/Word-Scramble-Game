@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Word Scramble Game/Word Scramble Game.vcxproj" Id="c0ef8bac-7f1a-449c-9ae7-a5a248fb03b4" />
+</Solution>
