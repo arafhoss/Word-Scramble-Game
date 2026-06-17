@@ -16,6 +16,7 @@
 ```bash
 g++ main.cpp -o scramble
 ```
+### 2. Run the program
 #### Windows:
 scramble.exe
 #### Mac / Linux:
